@@ -1,0 +1,25 @@
+WOW Türkçe Kelime Bulucu sözlük özeti
+TDK kökleri: 58833
+Kelimelik: 64374
+Hunspell kökleri: 75908
+TLA ham: 383489
+TLA uygun uzunluk: 329530
+Özel isim olarak elenen: 1963
+İl ve ülke adları: 290
+WOW sözlüğü: 62418
+Çekimli sözlük: 3484938
+Hazırlama süresi: 124.9 sn
+
+Kaynaklar:
+- TDK Güncel Türkçe Sözlük listesi (CanNuhlar/Turkce-Kelime-Listesi)
+- Kelimelik oyun sözlüğü (kamilmielnik/scrabble-dictionaries)
+- TLA geniş Türkçe liste (aynı arşiv)
+- TDD Hunspell-tr 1.1.1 (LibreOffice/dictionaries, MPL 2.0)
+
+Sınırlamalar:
+- WOW'un resmi kelime listesi kapalıdır; oyun bazı sözlük kelimelerini reddedebilir.
+- Kişi adları elenir; il ve ülke adları sözlüğe dahildir.
+- Şapkalı harfler sadeleştirilir: zekâ → zeka.
+- WOW sözlüğü TDK ve Kelimelik maddelerinden oluşur; Hunspell kesik kökleri elenir.
+- Çekimli kip isteğe bağlıdır; WOW çoğu zaman yalın sözlük maddelerini kabul eder.
+- Kara liste data/wow_kara_liste.txt dosyasından düzenlenebilir.

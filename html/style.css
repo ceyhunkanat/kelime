@@ -1,0 +1,147 @@
+:root {
+  --siyah: #0b0b0b;
+  --antrasit: #141414;
+  --panel: #1b1b1b;
+  --cizgi: #3a3a3a;
+  --gri: #9a9a9a;
+  --acik-gri: #cfcfcf;
+  --beyaz: #f4f4f4;
+  --sari: #e0b93a;
+  --sari-koyu: #b8921f;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  background:
+    radial-gradient(circle at top, #1a1a1a 0%, var(--siyah) 48%);
+  color: var(--beyaz);
+}
+
+.sayfa {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 36px 18px 48px;
+}
+
+.ust { margin-bottom: 8px; }
+
+.etiket {
+  margin: 0 0 8px;
+  color: var(--sari);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 1.85rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.aciklama,
+.durum {
+  margin: 0;
+  color: var(--gri);
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 150px auto;
+  gap: 12px;
+  align-items: end;
+  margin: 24px 0 14px;
+  padding: 16px;
+  background: var(--panel);
+  border: 1px solid var(--cizgi);
+  border-radius: 14px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: var(--acik-gri);
+  font-size: 0.88rem;
+}
+
+input {
+  font: inherit;
+  color: var(--beyaz);
+  padding: 11px 12px;
+  border: 1px solid #4a4a4a;
+  border-radius: 8px;
+  background: var(--antrasit);
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--sari);
+  box-shadow: 0 0 0 3px rgba(224, 185, 58, 0.18);
+}
+
+button {
+  font: inherit;
+  font-weight: 700;
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--sari);
+  color: #111;
+  cursor: pointer;
+}
+
+button:hover { background: #ecc44d; }
+button:active { background: var(--sari-koyu); }
+
+.hata {
+  color: #f0d27a;
+  background: #2a2414;
+  border: 1px solid #5a4a1c;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.kutu {
+  background: var(--panel);
+  border: 1px solid var(--cizgi);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin-top: 14px;
+  min-height: 88px;
+}
+
+.kutu h2 {
+  margin: 0 0 10px;
+  color: var(--sari);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.sonuc {
+  min-height: 1.6em;
+  color: var(--beyaz);
+  font-family: Consolas, "Courier New", monospace;
+  line-height: 1.75;
+  white-space: pre-wrap;
+}
+
+.gruplar h3 {
+  margin: 14px 0 4px;
+  color: var(--acik-gri);
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.gruplar h3:first-child { margin-top: 0; }
+
+@media (max-width: 700px) {
+  .form { grid-template-columns: 1fr; }
+}

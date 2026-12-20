@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pkl
+.venv/
+venv/
+data/sozluk_cekimli.txt
+data/kaynak/tla.txt
+data/kaynak/tr_TR.aff
+data/kaynak/tr_TR.dic

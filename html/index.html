@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WOW Türkçe Kelime Bulucu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="sayfa">
+    <header class="ust">
+      <p class="etiket">Words of Wonders</p>
+      <h1>Türkçe Kelime Bulucu</h1>
+      <p class="aciklama">Harfleri boşluklu veya bitişik yazın.</p>
+    </header>
+
+    <form id="form" class="form">
+      <label>
+        Harfler
+        <input id="harfler" type="text" autocomplete="off" spellcheck="false">
+      </label>
+      <label class="kisa">
+        Minimum uzunluk
+        <input id="minUzunluk" type="number" min="3" max="15" value="3">
+      </label>
+      <button type="submit">Kelimeleri Bul</button>
+    </form>
+
+    <p id="durum" class="durum">Sözlük yükleniyor...</p>
+    <p id="hata" class="hata" hidden></p>
+
+    <section class="kutu">
+      <h2>Tüm harfleri kullanan kelimeler</h2>
+      <div id="tamKelimeler" class="sonuc"></div>
+    </section>
+
+    <section class="kutu">
+      <h2>Uzunluğa göre diğer kelimeler</h2>
+      <div id="digerKelimeler" class="sonuc gruplar"></div>
+    </section>
+  </main>
+
+  <script src="sozluk.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

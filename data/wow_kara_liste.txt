@@ -1,0 +1,43 @@
+# WOW ve benzeri harf oyunlarında genellikle kabul edilmeyen kelimeler.
+# Her satıra bir kelime yazın. # ile başlayan satırlar yok sayılır.
+# Listeyi oyunda reddedilen kelimelerle güncelleyebilirsiniz.
+
+www
+http
+https
+pdf
+xml
+html
+sms
+tv
+dvd
+cd
+tl
+kg
+cm
+mm
+km
+vs
+vb
+bkz
+dr
+prof
+doç
+mah
+sok
+cad
+apt
+no
+fax
+email
+wifi
+bluetooth
+python
+java
+linux
+windows
+google
+facebook
+instagram
+youtube
+twitter
