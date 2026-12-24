@@ -93,6 +93,12 @@ class OrnekAramaTest(unittest.TestCase):
         for il in iller:
             self.assertIn(il, self.sozluk, il)
 
+    def test_japonca_ve_dil_adlari(self) -> None:
+        sonuc = self._ara("J A P O N C A")
+        self.assertIn("japonca", sonuc.tam_kelimeler)
+        for dil in ("japonca", "ingilizce", "almanca", "türkçe", "arapça", "korece"):
+            self.assertIn(dil, self.sozluk, dil)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -67,6 +67,7 @@ abasız
 abasızlık
 abaşo
 abat
+abazaca
 abazan
 abazanlaşma
 abazanlaşmak
@@ -95,6 +96,7 @@ aberometre
 abes
 abeslang
 abeslik
+abhazca
 abhazya
 abıhayat
 abıkevser
@@ -202,6 +204,7 @@ acem
 acemaşiran
 acemborusu
 acembuselik
+acemce
 acemi
 acemice
 acemicesine
@@ -677,6 +680,7 @@ aforozlanma
 aforozlanmak
 aforozlu
 afra
+afrikaanca
 afrodizyak
 afsun
 afsuncu
@@ -1241,6 +1245,7 @@ akisli
 akissiz
 akit
 akitli
+akkadca
 akkaraman
 akkarınca
 akkarıncalar
@@ -2041,6 +2046,7 @@ almaç
 almak
 almamazlık
 almanak
+almanca
 almanlık
 almanya
 almanyalı
@@ -2073,6 +2079,7 @@ alşimist
 alt
 altar
 altay
+altayca
 alternatif
 alternatifli
 alternatiflik
@@ -2218,6 +2225,7 @@ amenajman
 amenna
 amentü
 amerika
+amerikanca
 amerikaüzümü
 amerikyum
 ametal
@@ -2230,6 +2238,7 @@ amfibyumlar
 amfiteatr
 amfizem
 amfora
+amharca
 amigo
 amigoluk
 amil
@@ -2996,6 +3005,7 @@ aralıkta
 arama
 aramak
 aramca
+aramice
 aranabilme
 aranabilmek
 aranılma
@@ -3008,6 +3018,7 @@ aranma
 aranmak
 arantı
 arap
+arapça
 arapsaçı
 ararot
 arasız
@@ -3259,6 +3270,7 @@ armutsu
 armuz
 arnavutbacası
 arnavutciğeri
+arnavutça
 arnavutluk
 arnavutluklu
 arnika
@@ -3665,6 +3677,7 @@ asudelik
 asuman
 asuncion
 asur
+asurca
 asyön
 aşabilme
 aşabilmek
@@ -4045,7 +4058,6 @@ attırtmak
 atv
 aura
 aut
-av
 avadan
 avadancı
 avadanlık
@@ -4082,6 +4094,7 @@ avantür
 avantüriye
 avantüriyer
 avara
+avarca
 avare
 avareleşme
 avareleşmek
@@ -4418,6 +4431,7 @@ aylıksız
 ayma
 aymak
 aymamazlık
+aymaraca
 aymaz
 aymazlaşabilme
 aymazlaşabilmek
@@ -4628,6 +4642,8 @@ azel
 azelleşme
 azelleşmek
 azerbaycan
+azerbaycanca
+azerice
 azgın
 azgınlaşma
 azgınlaşmak
@@ -5351,6 +5367,7 @@ balkabağı
 balkadın
 balkan
 balkanlık
+balkarca
 balkı
 balkıma
 balkımak
@@ -5724,6 +5741,7 @@ basitleştirilmek
 basitleştirme
 basitleştirmek
 basitlik
+baskça
 basket
 basketbol
 basketbolcu
@@ -5947,6 +5965,7 @@ başkonsolosluk
 başköşe
 başkumandan
 başkumandanlık
+başkurtça
 başlahana
 başlama
 başlamak
@@ -6525,6 +6544,7 @@ belagatsiz
 belahet
 belalı
 belarus
+belarusça
 belası
 belasız
 belasızlık
@@ -6796,6 +6816,7 @@ benekleşmek
 benekli
 beneklilik
 beneksiz
+bengalce
 bengi
 bengileşme
 bengileşmek
@@ -6912,6 +6933,7 @@ beraberlik
 berat
 berbat
 berber
+berberice
 berberlik
 berceste
 berdel
@@ -8599,6 +8621,7 @@ boşlaşmak
 boşlatma
 boşlatmak
 boşluk
+boşnakça
 boşuna
 boşunalık
 boşvermiş
@@ -8992,6 +9015,7 @@ bravo
 brazzaville
 bre
 breş
+bretonca
 brezil
 brezilya
 brıçka
@@ -9233,6 +9257,7 @@ buldurma
 buldurmak
 buldurtma
 buldurtmak
+bulgarca
 bulgari
 bulgaristan
 bulgu
@@ -9440,6 +9465,7 @@ burkuverme
 burkuvermek
 burlesk
 burma
+burmaca
 burmak
 burnaz
 burs
@@ -10022,6 +10048,7 @@ castries
 casus
 casusluk
 catering
+cavaca
 cavalacoz
 cavlak
 cavlaklık
@@ -10271,6 +10298,7 @@ cereyansız
 cerh
 ceride
 ceriha
+cermence
 cerrah
 cerrahi
 cerrahlık
@@ -10963,6 +10991,7 @@ cüzzamlı
 çağanak
 çağanoz
 çağatay
+çağatayca
 çağcıl
 çağcıllaşma
 çağcıllaşmak
@@ -11739,6 +11768,7 @@ cüzzamlı
 çek
 çekberi
 çekbırak
+çekçe
 çekçek
 çekçekli
 çekebilme
@@ -12123,6 +12153,7 @@ cüzzamlı
 çeri
 çeribaşı
 çeribaşılık
+çerkezce
 çerkeztavuğu
 çermik
 çerviş
@@ -12781,9 +12812,11 @@ cüzzamlı
 çimmek
 çin
 çinakop
+çince
 çinçilya
 çinçilyagiller
 çinekop
+çingenece
 çingil
 çini
 çinici
@@ -13412,6 +13445,7 @@ cüzzamlı
 çuvallayıvermek
 çuvallı
 çuvalsız
+çuvaşça
 çük
 çükündür
 çükür
@@ -13793,6 +13827,7 @@ danaayağı
 danaburnu
 danacı
 danadili
+danca
 dancing
 dandik
 dandikleşme
@@ -13913,6 +13948,7 @@ darılmaca
 darılmak
 darıltma
 darıltmak
+darice
 darlama
 darlamak
 darlanma
@@ -18970,6 +19006,7 @@ erksizlik
 erlik
 erme
 ermek
+ermenice
 ermenistan
 ermenistanlı
 ermin
@@ -19116,6 +19153,7 @@ eskileşmek
 eskilik
 eskime
 eskimek
+eskimoca
 eskimsi
 eskişehir
 eskitebilme
@@ -19173,6 +19211,7 @@ esneyiş
 espadril
 espas
 espaslı
+esperanto
 esperi
 espiyonaj
 espressivo
@@ -19215,6 +19254,7 @@ estirilmek
 estirme
 estirmek
 estomp
+estonca
 estonya
 esvap
 esvaplı
@@ -19462,6 +19502,7 @@ etraflı
 etraflıca
 etraflılık
 etriye
+etrüskçe
 etsel
 etsiz
 ettirebilme
@@ -19929,7 +19970,9 @@ farmakolojik
 farmakope
 farmason
 farmasonluk
+faroece
 fars
+farsça
 farslaşma
 farslaşmak
 farslaştırılma
@@ -20092,6 +20135,7 @@ feldmareşal
 feldspat
 felek
 felekiyat
+felemenkçe
 felfelek
 felfelleme
 felfellemek
@@ -20122,6 +20166,7 @@ fenercilik
 fenerli
 fenersiz
 fenik
+fenikece
 fenlenme
 fenlenmek
 fennen
@@ -20508,6 +20553,7 @@ fiili
 fiilimsi
 fiiliyat
 fiji
+fijice
 fikir
 fikirci
 fikirdeş
@@ -20559,6 +20605,7 @@ filikacılık
 filikalık
 filinta
 filintalı
+filipince
 filipinler
 filiskin
 filistin
@@ -20615,6 +20662,7 @@ fincancı
 fincancılık
 fincandibi
 fincanlık
+fince
 fingirdek
 fingirdeklik
 fingirdeme
@@ -20752,6 +20800,7 @@ fizyoterapi
 fizyoterapist
 flama
 flamacı
+flamanca
 flamangiller
 flamanlar
 flambe
@@ -21002,6 +21051,7 @@ franklık
 frankofon
 fransa
 fransalı
+fransızca
 fransiyum
 frapan
 frape
@@ -21011,6 +21061,7 @@ frenci
 frencilik
 frengi
 frengili
+frenkçe
 frenleme
 frenlemek
 frenlenme
@@ -21157,6 +21208,7 @@ gagalaşma
 gagalaşmak
 gagalı
 gagamsı
+gagavuzca
 gah
 gahi
 gahice
@@ -21177,6 +21229,7 @@ galalit
 galat
 galatıhis
 galatımeşhur
+galce
 gale
 galebe
 galenit
@@ -21191,6 +21244,7 @@ gali
 galiba
 galibarda
 galibiyet
+galiçyaca
 galip
 galiz
 galler
@@ -22473,6 +22527,7 @@ goril
 goşist
 goşistlik
 goşizm
+gotça
 goygoy
 goygoycu
 goygoyculuk
@@ -22565,6 +22620,7 @@ göksel
 göksoğan
 gökşin
 göktırmalayan
+göktürkçe
 gökyüzü
 göl
 gölalası
@@ -23054,6 +23110,7 @@ gravürcülük
 gravyer
 greçka
 grejuva
+grekçe
 grekoromen
 gremse
 gren
@@ -23088,6 +23145,7 @@ groston
 grostonluk
 grotesk
 grönland
+grönlandca
 grup
 gruplandırma
 gruplandırmak
@@ -23101,6 +23159,7 @@ gruplaştırmak
 guaj
 guano
 guarani
+guaranice
 guard
 guatemala
 guatr
@@ -23503,6 +23562,7 @@ gürbüzleşmek
 gürbüzlük
 gürcistan
 gürcistanlı
+gürcüce
 güre
 gürecilik
 güreş
@@ -23807,6 +23867,7 @@ hakan
 hakanlık
 hakaret
 hakaretamiz
+hakasça
 hakça
 hakçası
 hakem
@@ -23867,6 +23928,7 @@ haktanır
 haktanırlık
 hal
 hala
+halaçça
 halalık
 halas
 halaskar
@@ -24561,6 +24623,7 @@ hattatlık
 hattıhareket
 hatun
 hatuncuk
+hausaca
 hav
 hava
 havaalanı
@@ -24785,6 +24848,7 @@ hazakatli
 hazan
 hazandide
 hazar
+hazarca
 hazari
 hazcı
 hazcılık
@@ -25235,6 +25299,7 @@ hırtapoz
 hırtapozluk
 hırtlamba
 hırtlık
+hırvatça
 hırvatistan
 hısım
 hısımlık
@@ -25462,6 +25527,7 @@ hinoğluhin
 hinoğluhinleşme
 hinoğluhinleşmek
 hinoğluhinlik
+hintçe
 hinterlant
 hinthorozu
 hintli
@@ -25558,6 +25624,7 @@ hitabet
 hitam
 hitan
 hitap
+hititçe
 hiyerarşi
 hiyerarşik
 hiyeroglif
@@ -25608,6 +25675,7 @@ holiganlık
 holistik
 holizm
 hollanda
+hollandaca
 holmiyum
 hologram
 hologramlı
@@ -26375,6 +26443,7 @@ ibne
 ibnelik
 ibra
 ibraname
+ibranice
 ibraz
 ibre
 ibret
@@ -27482,6 +27551,7 @@ infiratçılık
 infisah
 infografik
 informel
+ingilizce
 ingilizsever
 ingiltere
 ingiltereli
@@ -27771,6 +27841,7 @@ irkinti
 irkme
 irkmek
 irlanda
+irlandaca
 irmik
 ironi
 ironik
@@ -27856,6 +27927,8 @@ iskelet
 iskemle
 iskerlet
 iskete
+iskitçe
+iskoçça
 iskonto
 iskontolu
 iskontosuz
@@ -27866,6 +27939,7 @@ iskorpitgiller
 iskota
 islamabad
 islamofobi
+islavca
 isleme
 islemek
 islenme
@@ -27882,6 +27956,7 @@ isot
 ispalya
 ispanya
 ispanyalı
+ispanyolca
 ispanyolet
 ispari
 ispat
@@ -28123,6 +28198,7 @@ istop
 istralya
 istrongilos
 isveç
+isveççe
 isviçre
 isyan
 isyancı
@@ -28321,6 +28397,7 @@ itaatsizlik
 italik
 italya
 italyalı
+italyanca
 itap
 itayağı
 itboğan
@@ -28556,6 +28633,7 @@ izinname
 izinsiz
 izinsizlik
 izlanda
+izlandaca
 izlek
 izleksel
 izlem
@@ -28637,6 +28715,7 @@ janjanlı
 janr
 jant
 janti
+japonca
 japone
 japonya
 japonyalı
@@ -29851,6 +29930,7 @@ kanto
 kantocu
 kantoculuk
 kanton
+kantonca
 kantonit
 kanun
 kanuncu
@@ -30114,6 +30194,7 @@ karaçalı
 karaçalılık
 karaçam
 karaçay
+karaçayca
 karaçayır
 karaçöpleme
 karadağ
@@ -30137,10 +30218,12 @@ karahanlıca
 karahindiba
 karahumma
 karaiğne
+karaimce
 karakabarcık
 karakaçan
 karakafes
 karakalpak
+karakalpakça
 karakarga
 karakaş
 karakavak
@@ -30191,6 +30274,7 @@ karama
 karamak
 karaman
 karamandola
+karamanlıca
 karambol
 karamel
 karamela
@@ -30840,6 +30924,7 @@ kataklaz
 katakofti
 katakomp
 katakulli
+katalanca
 katalepsi
 kataleptik
 katalitik
@@ -31424,6 +31509,7 @@ kazabilmek
 kazaen
 kazağı
 kazak
+kazakça
 kazakistan
 kazakistanlı
 kazaklık
@@ -31550,6 +31636,7 @@ keçisağan
 keçisakalı
 keçisedefi
 keçitırnağı
+keçuvaca
 keder
 kederlendirme
 kederlendirmek
@@ -31679,6 +31766,7 @@ kelli
 kellik
 keloğlan
 kelt
+keltçe
 kem
 kemakan
 kemal
@@ -32287,6 +32375,7 @@ kınlılık
 kınnap
 kınsız
 kınsızlık
+kıpçakça
 kıpık
 kıpıklık
 kıpırdak
@@ -32324,6 +32413,7 @@ kıpramak
 kıprayış
 kıprayışlı
 kıprayışsız
+kıptice
 kır
 kıraat
 kıraathane
@@ -32373,6 +32463,7 @@ kırdırtma
 kırdırtmak
 kırgın
 kırgınlık
+kırgızca
 kırgızistan
 kırgızistanlı
 kırıcı
@@ -32398,6 +32489,7 @@ kırım
 kırımçak
 kırımçakça
 kırımlı
+kırımtatarcası
 kırınım
 kırınma
 kırınmak
@@ -33328,6 +33420,7 @@ kloş
 kloşet
 klozet
 klüz
+kmerce
 koala
 koalisyon
 koaptör
@@ -34038,6 +34131,7 @@ kordon
 kordone
 kordonlu
 kore
+korece
 korelasyon
 koreograf
 koreografi
@@ -34114,6 +34208,7 @@ korseci
 korsecilik
 korseli
 korsesiz
+korsikaca
 kort
 korte
 kortej
@@ -34440,6 +34535,7 @@ köktenci
 köktencilik
 kökteş
 kökteşlik
+köktürkçe
 kölçer
 köle
 köleci
@@ -34979,6 +35075,7 @@ kulyuç
 kum
 kuma
 kumalı
+kumanca
 kumanda
 kumandalı
 kumandan
@@ -35035,6 +35132,7 @@ kumsallık
 kumsu
 kumsuz
 kumuç
+kumukça
 kumul
 kunda
 kundak
@@ -35794,6 +35892,7 @@ kürsör
 kürsü
 kürtaj
 kürtajcı
+kürtçe
 kürtün
 kürüme
 kürümek
@@ -36035,6 +36134,7 @@ lansman
 lantan
 lantanit
 lao
+laoca
 laos
 lap
 lapa
@@ -36048,6 +36148,7 @@ lapilli
 lapina
 lapinagiller
 lapislazuli
+laponca
 lappadak
 lappadanak
 laptop
@@ -36092,6 +36193,7 @@ latiflik
 latifundia
 latifundiacılık
 latilokum
+latince
 latinize
 laubali
 laubalice
@@ -36131,6 +36233,7 @@ laytmotif
 layuhti
 laza
 lazanya
+lazca
 lazer
 lazım
 lazıme
@@ -36235,6 +36338,8 @@ leşker
 letafet
 letarji
 letarjik
+letçe
+letonca
 letonya
 leva
 levanten
@@ -36438,6 +36543,7 @@ litre
 litrelerce
 litrelik
 liturya
+litvanca
 litvanya
 lityum
 lityumlu
@@ -36636,6 +36742,7 @@ mabeyincilik
 mablak
 mabude
 mabut
+macarca
 macaristan
 macaristanlı
 macera
@@ -36957,6 +37064,7 @@ makber
 makbul
 makbullük
 makbuz
+makedonca
 makedonya
 maket
 maketçi
@@ -37036,6 +37144,7 @@ malarya
 malatya
 malavi
 malay
+malayalamca
 malayani
 malayanilik
 malayca
@@ -37048,6 +37157,7 @@ maldivler
 male
 malen
 malezya
+malezyaca
 malgama
 mali
 malihülya
@@ -37062,6 +37172,7 @@ maliyetli
 maliyetsiz
 maliyetsizlik
 malkadın
+malkarca
 malkıran
 malkoç
 mallanma
@@ -37125,6 +37236,7 @@ manca
 mancana
 mancınık
 mancınıkçı
+mançuca
 manda
 mandacı
 mandacılık
@@ -37289,6 +37401,7 @@ manzarasız
 manzarasızlık
 manzum
 manzume
+maorice
 mapa
 mapus
 mapushane
@@ -37303,6 +37416,7 @@ marangozluk
 maranta
 maraşlı
 maraşlılık
+marathice
 maraton
 maratoncu
 maratonculuk
@@ -39075,6 +39189,7 @@ modülasyon
 modüler
 modüllü
 mogadişu
+moğolca
 moğolistan
 moğolistanlı
 moher
@@ -39085,6 +39200,7 @@ molalı
 molas
 molasız
 moldova
+moldovaca
 moldovan
 molekül
 moleküler
@@ -40952,6 +41068,7 @@ nemalandırmak
 nemalanma
 nemalanmak
 nemcil
+nemçe
 nemçeker
 nemdenetir
 nemf
@@ -40985,6 +41102,7 @@ neoplatonizm
 neoplazma
 neozoik
 nepal
+nepalce
 nepotist
 nepotizm
 neptünyum
@@ -41331,6 +41449,7 @@ nodullanma
 nodullanmak
 nodullu
 nodül
+nogayca
 nohudi
 nohut
 nohutlu
@@ -41379,6 +41498,7 @@ normallik
 normalüstü
 normatif
 norveç
+norveççe
 nostalji
 nostaljik
 nosyon
@@ -41676,6 +41796,7 @@ oğullu
 oğulluk
 oğulsuz
 oğuz
+oğuzca
 oha
 ohlama
 ohlamak
@@ -42348,6 +42469,7 @@ oryantasyon
 oryantiring
 oslo
 osmaniye
+osmanlıca
 osmiyum
 osmiyumlu
 osteolog
@@ -43381,6 +43503,7 @@ ozuga
 öylesi
 öylesine
 öyleyse
+özbekçe
 özbekistan
 özbekistanlı
 özbeöz
@@ -44336,6 +44459,7 @@ peçelemek
 peçelenme
 peçelenmek
 peçeli
+peçenekçe
 peçesiz
 peçete
 peçeteli
@@ -44452,6 +44576,7 @@ pembemtırak
 pembezar
 pena
 penaltı
+pencapça
 pencere
 pencerecik
 pencereli
@@ -44661,6 +44786,7 @@ peştamalcılık
 peştamallı
 peştamallık
 peştamalsız
+peştuca
 pet
 petek
 petrifikasyon
@@ -45173,6 +45299,7 @@ polüm
 polyannacı
 polyannacılık
 polyester
+pomakça
 pomat
 pomelo
 pompa
@@ -45235,6 +45362,7 @@ portbagaj
 portbebe
 porte
 portekiz
+portekizce
 portföy
 portma
 portmak
@@ -46433,6 +46561,7 @@ rolcülük
 rom
 roma
 roman
+romanca
 romancı
 romancılık
 romanesk
@@ -46573,14 +46702,17 @@ rulmanlı
 rulmansız
 rulo
 rumba
+rumca
 rumeli
 rumen
+rumence
 rumi
 rumuz
 rumuzlu
 run
 runik
 rupi
+rusça
 rustai
 rustik
 rusya
@@ -46993,6 +47125,7 @@ saha
 sahabe
 sahabet
 sahabetçi
+sahaca
 sahaf
 sahaflık
 sahan
@@ -47394,6 +47527,7 @@ samimiyetle
 samimiyetsiz
 samimiyetsizlik
 samoa
+samoaca
 samoyetçe
 samsa
 samsun
@@ -47505,6 +47639,7 @@ sansasyon
 sansasyonel
 sansasyonellik
 sansız
+sanskritçe
 sansüalizm
 sansür
 sansürcü
@@ -47665,6 +47800,7 @@ sardırmak
 sardoğan
 sardun
 sardunya
+sardunyaca
 sardunyagiller
 sarf
 sarfınazar
@@ -49406,6 +49542,7 @@ sırnaşma
 sırnaşmak
 sırnaştırma
 sırnaştırmak
+sırpça
 sırretme
 sırretmek
 sırrolma
@@ -50082,6 +50219,7 @@ slalom
 slalomcu
 slap
 slash
+slavca
 slavlaştırma
 slavlaştırmak
 slayt
@@ -50094,7 +50232,9 @@ sloganlaşmak
 sloganlaştırma
 sloganlaştırmak
 sloganvari
+slovakça
 slovakya
+slovence
 slovenya
 smaç
 smaçör
@@ -50150,6 +50290,8 @@ soğanlama
 soğanlamak
 soğanlı
 soğansı
+soğdakça
+soğdca
 soğrulma
 soğrulmak
 soğrumsama
@@ -50300,6 +50442,7 @@ soma
 somak
 somaki
 somali
+somalice
 somata
 somnambulizm
 somon
@@ -51077,6 +51220,7 @@ suna
 sunabilme
 sunabilmek
 sunak
+sundaca
 sundurma
 sundurmak
 sungu
@@ -51256,6 +51400,7 @@ sümbüli
 sümbülteber
 sümek
 sümen
+sümerce
 sümkürme
 sümkürmek
 sümkürtme
@@ -51523,6 +51668,7 @@ sürüvermek
 sürveyan
 sürveyanlık
 sürveyans
+süryanice
 süs
 süsen
 süsengiller
@@ -51628,6 +51774,7 @@ süzüntü
 süzüş
 süzüşme
 süzüşmek
+svahilice
 svaziland
 şaban
 şabanlaşma
@@ -52616,6 +52763,7 @@ svaziland
 şomluk
 şopar
 şoparlık
+şorca
 şorlama
 şorlamak
 şorolo
@@ -52880,6 +53028,7 @@ tabut
 tabutluk
 tabütüvan
 tabya
+tacikçe
 tacikistan
 tacikistanlı
 tacil
@@ -52917,6 +53066,7 @@ tafsilatlı
 tafta
 tagaddi
 tagallüp
+tagalogca
 tagayyür
 tağşiş
 tağyir
@@ -53288,6 +53438,7 @@ tamburacı
 tamburacılık
 tamburi
 tamik
+tamilce
 tamim
 tamir
 tamirat
@@ -53931,6 +54082,7 @@ taşsı
 taşsız
 tat
 tatar
+tatarca
 tatarcık
 tatarı
 tataristanlı
@@ -54546,6 +54698,7 @@ telesiyej
 teleskobik
 teleskop
 teletıp
+teleütçe
 televizyon
 televizyoncu
 televizyonculuk
@@ -54592,6 +54745,7 @@ telsizcilik
 teltik
 teltikli
 teltiksiz
+teluguca
 telve
 telvis
 telyazı
@@ -55548,6 +55702,7 @@ tıynet
 tıynetli
 tıynetsiz
 tıynetsizlik
+tibetçe
 ticani
 ticanilik
 ticaret
@@ -55563,6 +55718,7 @@ tiftik
 tiftiklenme
 tiftiklenmek
 tifüs
+tigrinya
 tik
 tike
 tikel
@@ -55711,6 +55867,7 @@ tizleşmek
 tobago
 tofu
 togo
+toharca
 toht
 tohum
 tohumcu
@@ -55829,6 +55986,7 @@ tonaj
 tonalite
 toner
 tonga
+tongaca
 tonik
 tonilato
 tonilatoluk
@@ -56388,6 +56546,7 @@ tunçlaştırma
 tunçlaştırmak
 tundra
 tungsten
+tunguzca
 tunik
 tunus
 tur
@@ -56591,6 +56750,7 @@ tutuverme
 tutuvermek
 tutya
 tuva
+tuvaca
 tuval
 tuvalet
 tuvaletçi
@@ -56787,6 +56947,7 @@ türetme
 türetmek
 türev
 türeyiş
+türkçe
 türkçeleştiriliş
 türkçeleştirilme
 türkçeleştirilmek
@@ -56798,6 +56959,7 @@ türkkıyması
 türkkupası
 türkleştirilme
 türkleştirilmek
+türkmence
 türkmenistan
 türkmenistanlı
 türkü
@@ -57071,6 +57233,7 @@ ukraynaca
 ukubet
 ukulele
 ulaç
+ulahça
 ulak
 ulam
 ulama
@@ -57292,6 +57455,7 @@ urbalı
 urbanizm
 urbasız
 urbasızlık
+urduca
 urfalı
 urfalılık
 urgan
@@ -57578,6 +57742,7 @@ uygunluk
 uygunsuz
 uygunsuzca
 uygunsuzluk
+uygurca
 uyku
 uykucu
 uykucubaşı
@@ -58799,6 +58964,7 @@ vidolu
 vidosuz
 vientiane
 vietnam
+vietnamca
 vigla
 viglacı
 vikaye
@@ -59141,6 +59307,7 @@ yahni
 yahşi
 yahşilik
 yahu
+yahudice
 yahut
 yak
 yaka
@@ -59268,6 +59435,7 @@ yaktırabilmek
 yaktırma
 yaktırmak
 yakut
+yakutça
 yakutumsu
 yal
 yalabık
@@ -61037,6 +61205,7 @@ yıvışık
 yıvışıklık
 yıvışma
 yıvışmak
+yidişçe
 yiğit
 yiğitbaşı
 yiğitçe
@@ -61292,6 +61461,7 @@ yormak
 yortma
 yortmak
 yortu
+yorubaca
 yorucu
 yorulabilme
 yorulabilmek
@@ -61529,6 +61699,7 @@ yumuşayabilmek
 yumuşayış
 yuna
 yunak
+yunanca
 yunanistan
 yunanlı
 yunanlılık
@@ -62045,6 +62216,7 @@ zayıflık
 zayi
 zayiat
 zayiçe
+zazaca
 zeamet
 zeban
 zebani
@@ -62496,6 +62668,7 @@ zulalamak
 zulmet
 zulmetme
 zulmetmek
+zulu
 zulüm
 zum
 zumlama

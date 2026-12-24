@@ -64,6 +64,7 @@ def _pickle_guncel_mi(cekimli: bool) -> bool:
     txt = DATA / ("sozluk_cekimli.txt" if cekimli else "sozluk_wow.txt")
     kara = DATA / "wow_kara_liste.txt"
     yer = DATA / "yer_adlari.txt"
+    dil = DATA / "dil_adlari.txt"
     if not pkl.exists() or not txt.exists():
         return False
     pkl_zaman = pkl.stat().st_mtime
@@ -72,6 +73,8 @@ def _pickle_guncel_mi(cekimli: bool) -> bool:
     if kara.exists() and pkl_zaman < kara.stat().st_mtime:
         return False
     if yer.exists() and pkl_zaman < yer.stat().st_mtime:
+        return False
+    if dil.exists() and pkl_zaman < dil.stat().st_mtime:
         return False
     return True
 
@@ -101,10 +104,12 @@ def sozlugu_yukle(cekimli: bool = False) -> Sozluk:
     kelimeler = _liste_yukle(yol)
     kara_liste = kara_liste_yukle(DATA / "wow_kara_liste.txt")
     yer_adlari = yer_adlari_yukle(DATA / "yer_adlari.txt")
+    dil_adlari = yer_adlari_yukle(DATA / "dil_adlari.txt")
+    ek_adlar = yer_adlari | dil_adlari
     ozel_yol = DATA / "ozel_isimler.txt"
     ozel = _liste_yukle(ozel_yol) if ozel_yol.exists() else set()
-    ozel -= yer_adlari
-    kelimeler |= yer_adlari
+    ozel -= ek_adlar
+    kelimeler |= ek_adlar
     uygun = {
         kelime
         for kelime in kelimeler
@@ -112,7 +117,7 @@ def sozlugu_yukle(cekimli: bool = False) -> Sozluk:
             kelime,
             ozel_isimler=ozel,
             kara_liste=kara_liste,
-            yer_adlari=yer_adlari,
+            yer_adlari=ek_adlar,
         )
     }
     sozluk = Sozluk(uygun)

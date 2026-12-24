@@ -29,6 +29,7 @@ Kaynaklar `data/kaynak` içine indirilir, işlenmiş listeler `data/sozluk_wow.t
 - TLA geniş Türkçe liste
 - TDD Hunspell-tr (çekimli biçimler)
 - Türkiye'nin 81 ili ve ülkelerin Türkçe adları
+- Türkçe dil adları
 
 Varsayılan kip WOW için TDK + Kelimelik yalın maddelerini kullanır. Hunspell kesik kökleri bu listeye alınmaz. Çekimli kip çoğul, hâl ekleri ve TLA türevlerini de tarar.
 

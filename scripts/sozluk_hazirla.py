@@ -157,20 +157,22 @@ def hazirla() -> None:
 
     kara_liste = kara_liste_yukle(DATA / "wow_kara_liste.txt")
     yer_adlari = yer_adlari_yukle(DATA / "yer_adlari.txt")
+    dil_adlari = yer_adlari_yukle(DATA / "dil_adlari.txt")
+    ek_adlar = yer_adlari | dil_adlari
     tdk_kokler, ozel_isimler = tdk_kaynaklarini_ayir(tdk_yol)
-    ozel_isimler -= yer_adlari
+    ozel_isimler -= ek_adlar
     kelimelik = duz_liste_yukle(kelimelik_yol)
     tla = duz_liste_yukle(tla_yol)
     hs_kokler = hunspell_kokleri(hunspell_dic)
 
     # Hunspell kökleri kesik gövde içerebildiği için WOW listesine alınmaz.
     wow: set[str] = set()
-    for kelime in tdk_kokler | kelimelik | yer_adlari:
+    for kelime in tdk_kokler | kelimelik | ek_adlar:
         if wow_icin_uygun_mu(
             kelime,
             ozel_isimler=ozel_isimler,
             kara_liste=kara_liste,
-            yer_adlari=yer_adlari,
+            yer_adlari=ek_adlar,
         ):
             wow.add(kelime)
 
@@ -178,12 +180,12 @@ def hazirla() -> None:
     tla_uygun = {k for k in tla if 3 <= len(k) <= MAX_CEKIM}
 
     cekimli: set[str] = set(wow)
-    for kelime in cekim_adaylari | tla_uygun | yer_adlari:
+    for kelime in cekim_adaylari | tla_uygun | ek_adlar:
         if wow_icin_uygun_mu(
             kelime,
             ozel_isimler=ozel_isimler,
             kara_liste=kara_liste,
-            yer_adlari=yer_adlari,
+            yer_adlari=ek_adlar,
         ):
             cekimli.add(kelime)
 
@@ -207,6 +209,7 @@ def hazirla() -> None:
         f"TLA uygun uzunluk: {len(tla_uygun)}",
         f"Özel isim olarak elenen: {len(ozel_isimler)}",
         f"İl ve ülke adları: {len(yer_adlari)}",
+        f"Dil adları: {len(dil_adlari)}",
         f"WOW sözlüğü: {len(wow)}",
         f"Çekimli sözlük: {len(cekimli)}",
         f"Hazırlama süresi: {sure:.1f} sn",
@@ -217,10 +220,11 @@ def hazirla() -> None:
         "- TLA geniş Türkçe liste (aynı arşiv)",
         "- TDD Hunspell-tr 1.1.1 (LibreOffice/dictionaries, MPL 2.0)",
         "- Türkiye'nin 81 ili ve ülkelerin Türkçe adları (data/yer_adlari.txt)",
+        "- Türkçe dil adları (data/dil_adlari.txt)",
         "",
         "Sınırlamalar:",
         "- WOW'un resmi kelime listesi kapalıdır; oyun bazı sözlük kelimelerini reddedebilir.",
-        "- Kişi adları elenir; il ve ülke adları sözlüğe dahildir.",
+        "- Kişi adları elenir; il, ülke ve dil adları sözlüğe dahildir.",
         "- Çok sözcüklü ülke adları bitişik yazılır: Yeni Zelanda → yenizelanda.",
         "- Şapkalı harfler sadeleştirilir: zekâ → zeka.",
         "- WOW sözlüğü TDK ve Kelimelik maddelerinden oluşur; Hunspell kesik kökleri elenir.",
