@@ -7,6 +7,8 @@ Words of Wonders için, verilen harflerden üretilebilen Türkçe kelimeleri bul
 ```bat
 pip install -r requirements.txt
 python scripts\sozluk_hazirla.py
+python scripts\wow_cevap_topla.py
+python scripts\html_sozluk_yaz.py
 python main.py
 ```
 
@@ -15,14 +17,23 @@ veya `baslat.bat` dosyasına çift tıklayın.
 Komut satırı:
 
 ```bat
-python main.py --harfler "K A L İ L V İ"
+python main.py --harfler "N Ö B E T Ç İ"
+python main.py --harfler "K A L İ L V İ" --genis
 python main.py --harfler "Z R A K U E V" --cekimli
 python tests\test_ornekler.py
 ```
 
 ## Sözlük
 
-Kaynaklar `data/kaynak` içine indirilir, işlenmiş listeler `data/sozluk_wow.txt` ve `data/sozluk_cekimli.txt` olur.
+İki ayrı liste vardır:
+
+- `data/sozluk_wow_oyun.txt`: yayımlanmış WOW ana oyun, Guru ve günlük bulmaca cevapları. Varsayılan kip budur.
+- `data/sozluk_wow.txt`: TDK + Kelimelik geniş liste. Diğer kelime oyunları için durur.
+- `data/sozluk_cekimli.txt`: çekimli biçimler.
+
+Cevap listesini yenilemek için `python scripts/wow_cevap_topla.py` yeterlidir. Betik kaldığı yerden devam eder. Ham sayfalar `data/kaynak/wow_cevap` içindedir ve git'e alınmaz.
+
+Geniş sözlük kaynakları:
 
 - TDK kelime listesi
 - Kelimelik oyun sözlüğü
@@ -31,9 +42,7 @@ Kaynaklar `data/kaynak` içine indirilir, işlenmiş listeler `data/sozluk_wow.t
 - Türkiye'nin 81 ili ve ülkelerin Türkçe adları
 - Türkçe dil adları
 
-Varsayılan kip WOW için TDK + Kelimelik yalın maddelerini kullanır. Hunspell kesik kökleri bu listeye alınmaz. Çekimli kip çoğul, hâl ekleri ve TLA türevlerini de tarar.
-
-Sınırlamalar `data/sozluk_bilgi.txt` dosyasındadır. Oyunun reddettiği kelimeleri `data/wow_kara_liste.txt` içine ekleyebilirsiniz.
+Sınırlamalar `data/sozluk_bilgi.txt` ve `data/sozluk_oyun_bilgi.txt` dosyalarındadır. Oyunun reddettiği kelimeleri `data/wow_kara_liste.txt` içine ekleyebilirsiniz.
 
 ## HTML sürümü
 

@@ -17,6 +17,8 @@ Kaynaklar:
 - TDD Hunspell-tr 1.1.1 (LibreOffice/dictionaries, MPL 2.0)
 
 Sınırlamalar:
+- Varsayılan kip data/sozluk_wow_oyun.txt cevap listesini kullanır.
+- Bu geniş liste diğer kelime oyunları için --genis ile seçilir.
 - WOW'un resmi kelime listesi kapalıdır; oyun bazı sözlük kelimelerini reddedebilir.
 - Kişi adları elenir; il ve ülke adları sözlüğe dahildir.
 - Şapkalı harfler sadeleştirilir: zekâ → zeka.

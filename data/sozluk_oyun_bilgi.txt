@@ -1,0 +1,12 @@
+WOW cevap sözlüğü özeti
+Kaynak: https://wordsofwonders.net/tr/
+Taranan adres: 33806
+Başarılı sayfa: 33806
+Boş sayfa: 0
+Başarısız sayfa: 0
+Benzersiz kelime: 8071
+Süre: 7512.1 sn
+
+Bu liste yayımlanmış ana oyun, Guru ve günlük bulmaca cevaplarından üretilir.
+Izgarada görünmeyen bonus kelimeler eksik kalabilir.
+Ham sayfalar data/kaynak/wow_cevap altında tutulur ve git'e alınmaz.

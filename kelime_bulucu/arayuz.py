@@ -8,7 +8,14 @@ from tkinter import messagebox, ttk
 
 from kelime_bulucu.arama import AramaSonucu, kelimeleri_bul, sonucu_dogrula
 from kelime_bulucu.dogrulama import GirisHatasi, girisi_dogrula
-from kelime_bulucu.sozluk import Sozluk, sozluk_bilgisi, sozlugu_yukle
+from kelime_bulucu.sozluk import (
+    KIP_CEKIMLI,
+    KIP_GENIS,
+    KIP_OYUN,
+    Sozluk,
+    sozluk_bilgisi,
+    sozlugu_yukle,
+)
 from kelime_bulucu.turkce import turkce_buyult
 
 
@@ -20,7 +27,7 @@ class KelimeBulucuArayuz(tk.Tk):
         self.minsize(760, 560)
         self.configure(bg="#f4efe6")
 
-        self._sozlukler: dict[bool, Sozluk] = {}
+        self._sozlukler: dict[str, Sozluk] = {}
         self._mesgul = False
 
         self._stil_ayarla()
@@ -37,6 +44,7 @@ class KelimeBulucuArayuz(tk.Tk):
         stil.configure("TLabelframe", background="#f4efe6")
         stil.configure("TLabelframe.Label", font=("Segoe UI", 10, "bold"), background="#f4efe6")
         stil.configure("TCheckbutton", background="#f4efe6", font=("Segoe UI", 10))
+        stil.configure("TRadiobutton", background="#f4efe6", font=("Segoe UI", 10))
         stil.configure("TButton", font=("Segoe UI", 10, "bold"))
 
     def _bilesenleri_kur(self) -> None:
@@ -69,12 +77,25 @@ class KelimeBulucuArayuz(tk.Tk):
 
         secenek = ttk.Frame(ana)
         secenek.pack(fill=tk.X, pady=(10, 8))
+        self.kip = tk.StringVar(value=KIP_OYUN)
+        ttk.Radiobutton(
+            secenek,
+            text="WOW cevapları",
+            value=KIP_OYUN,
+            variable=self.kip,
+        ).pack(side=tk.LEFT)
+        ttk.Radiobutton(
+            secenek,
+            text="Geniş sözlük",
+            value=KIP_GENIS,
+            variable=self.kip,
+        ).pack(side=tk.LEFT, padx=(12, 0))
         self.cekimli = tk.BooleanVar(value=False)
         ttk.Checkbutton(
             secenek,
             text="Çekimli kelimeleri de dahil et (çoğul, hâl ekleri vb.)",
             variable=self.cekimli,
-        ).pack(side=tk.LEFT)
+        ).pack(side=tk.LEFT, padx=(12, 0))
         ttk.Button(secenek, text="Sözlük bilgisi", command=self._bilgi_goster).pack(side=tk.RIGHT)
 
         self.durum = ttk.Label(ana, text="Sözlük yükleniyor...")
@@ -102,17 +123,27 @@ class KelimeBulucuArayuz(tk.Tk):
     def _sozlukleri_isit(self) -> None:
         def is_yuku() -> None:
             try:
-                self._sozlukler[False] = sozlugu_yukle(False)
-                self.after(0, lambda: self.durum.configure(text=f"Sözlük hazır: {len(self._sozlukler[False])} kelime"))
+                self._sozlukler[KIP_OYUN] = sozlugu_yukle(kip=KIP_OYUN)
+                self.after(
+                    0,
+                    lambda: self.durum.configure(
+                        text=f"Sözlük hazır: {len(self._sozlukler[KIP_OYUN])} kelime (WOW cevapları)"
+                    ),
+                )
             except Exception as hata:  # noqa: BLE001
                 self.after(0, lambda: self._hata_goster(f"Sözlük yüklenemedi:\n{hata}"))
 
         threading.Thread(target=is_yuku, daemon=True).start()
 
-    def _sozluk_al(self, cekimli: bool) -> Sozluk:
-        if cekimli not in self._sozlukler:
-            self._sozlukler[cekimli] = sozlugu_yukle(cekimli)
-        return self._sozlukler[cekimli]
+    def _aktif_kip(self) -> str:
+        if self.cekimli.get():
+            return KIP_CEKIMLI
+        return self.kip.get() or KIP_OYUN
+
+    def _sozluk_al(self, kip: str) -> Sozluk:
+        if kip not in self._sozlukler:
+            self._sozlukler[kip] = sozlugu_yukle(kip=kip)
+        return self._sozlukler[kip]
 
     def _arama_baslat(self) -> None:
         if self._mesgul:
@@ -126,11 +157,11 @@ class KelimeBulucuArayuz(tk.Tk):
         self._mesgul = True
         self.bul_dugme.configure(state=tk.DISABLED)
         self.durum.configure(text="Aranıyor...")
-        cekimli = self.cekimli.get()
+        kip = self._aktif_kip()
 
         def is_yuku() -> None:
             try:
-                sozluk = self._sozluk_al(cekimli)
+                sozluk = self._sozluk_al(kip)
                 sonuc = kelimeleri_bul(harfler, sozluk.uzunluga_gore, min_uzunluk)
                 hatalar = sonucu_dogrula(sonuc)
                 self.after(0, lambda: self._sonucu_goster(sonuc, hatalar, len(sozluk)))

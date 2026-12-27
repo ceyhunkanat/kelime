@@ -17,6 +17,16 @@ from kelime_bulucu.turkce import turkce_sira_anahtari
 KOK = Path(__file__).resolve().parents[1]
 DATA = KOK / "data"
 
+KIP_OYUN = "oyun"
+KIP_GENIS = "genis"
+KIP_CEKIMLI = "cekimli"
+
+_KIP_DOSYA = {
+    KIP_OYUN: ("sozluk_wow_oyun.txt", "sozluk_wow_oyun.pkl"),
+    KIP_GENIS: ("sozluk_wow.txt", "sozluk_wow.pkl"),
+    KIP_CEKIMLI: ("sozluk_cekimli.txt", "sozluk_cekimli.pkl"),
+}
+
 
 class Sozluk:
     def __init__(
@@ -51,25 +61,41 @@ def _liste_yukle(yol: Path) -> set[str]:
     return kelimeler
 
 
+def kip_adi(cekimli: bool = False, kip: str | None = None) -> str:
+    if kip in _KIP_DOSYA:
+        return kip
+    return KIP_CEKIMLI if cekimli else KIP_GENIS
+
+
 def sozluk_hazir_mi() -> bool:
     return (DATA / "sozluk_wow.txt").exists() and (DATA / "sozluk_cekimli.txt").exists()
 
 
-def _pickle_yolu(cekimli: bool) -> Path:
-    return DATA / ("sozluk_cekimli.pkl" if cekimli else "sozluk_wow.pkl")
+def oyun_sozlugu_hazir_mi() -> bool:
+    return (DATA / "sozluk_wow_oyun.txt").exists()
 
 
-def _pickle_guncel_mi(cekimli: bool) -> bool:
-    pkl = _pickle_yolu(cekimli)
-    txt = DATA / ("sozluk_cekimli.txt" if cekimli else "sozluk_wow.txt")
-    kara = DATA / "wow_kara_liste.txt"
-    yer = DATA / "yer_adlari.txt"
-    dil = DATA / "dil_adlari.txt"
+def _pickle_yolu(kip: str) -> Path:
+    return DATA / _KIP_DOSYA[kip][1]
+
+
+def _txt_yolu(kip: str) -> Path:
+    return DATA / _KIP_DOSYA[kip][0]
+
+
+def _pickle_guncel_mi(kip: str) -> bool:
+    pkl = _pickle_yolu(kip)
+    txt = _txt_yolu(kip)
     if not pkl.exists() or not txt.exists():
         return False
     pkl_zaman = pkl.stat().st_mtime
     if pkl_zaman < txt.stat().st_mtime:
         return False
+    if kip == KIP_OYUN:
+        return True
+    kara = DATA / "wow_kara_liste.txt"
+    yer = DATA / "yer_adlari.txt"
+    dil = DATA / "dil_adlari.txt"
     if kara.exists() and pkl_zaman < kara.stat().st_mtime:
         return False
     if yer.exists() and pkl_zaman < yer.stat().st_mtime:
@@ -79,8 +105,9 @@ def _pickle_guncel_mi(cekimli: bool) -> bool:
     return True
 
 
-def pickle_kaydet(cekimli: bool, sozluk: Sozluk) -> None:
-    with _pickle_yolu(cekimli).open("wb") as dosya:
+def pickle_kaydet(cekimli: bool, sozluk: Sozluk, kip: str | None = None) -> None:
+    hedef = kip_adi(cekimli, kip)
+    with _pickle_yolu(hedef).open("wb") as dosya:
         pickle.dump(
             {"kelimeler": sozluk.kelimeler, "uzunluga_gore": sozluk.uzunluga_gore},
             dosya,
@@ -88,19 +115,40 @@ def pickle_kaydet(cekimli: bool, sozluk: Sozluk) -> None:
         )
 
 
-def sozlugu_yukle(cekimli: bool = False) -> Sozluk:
+def _oyun_sozlugu_yukle() -> Sozluk:
+    yol = _txt_yolu(KIP_OYUN)
+    if not yol.exists():
+        raise FileNotFoundError(
+            "WOW cevap sözlüğü yok. Önce python scripts/wow_cevap_topla.py çalıştırın."
+        )
+    kelimeler = {kelime for kelime in _liste_yukle(yol) if len(kelime) >= 3}
+    sozluk = Sozluk(kelimeler)
+    pickle_kaydet(False, sozluk, kip=KIP_OYUN)
+    return sozluk
+
+
+def sozlugu_yukle(cekimli: bool = False, kip: str | None = None) -> Sozluk:
+    hedef = kip_adi(cekimli, kip)
+    if hedef == KIP_OYUN:
+        if _pickle_guncel_mi(KIP_OYUN):
+            with _pickle_yolu(KIP_OYUN).open("rb") as dosya:
+                veri = pickle.load(dosya)
+            if isinstance(veri, dict) and "kelimeler" in veri:
+                return Sozluk(veri["kelimeler"], veri["uzunluga_gore"])
+        return _oyun_sozlugu_yukle()
+
     if not sozluk_hazir_mi():
         from scripts.sozluk_hazirla import hazirla
 
         hazirla()
 
-    if _pickle_guncel_mi(cekimli):
-        with _pickle_yolu(cekimli).open("rb") as dosya:
+    if _pickle_guncel_mi(hedef):
+        with _pickle_yolu(hedef).open("rb") as dosya:
             veri = pickle.load(dosya)
         if isinstance(veri, dict) and "kelimeler" in veri:
             return Sozluk(veri["kelimeler"], veri["uzunluga_gore"])
 
-    yol = DATA / ("sozluk_cekimli.txt" if cekimli else "sozluk_wow.txt")
+    yol = _txt_yolu(hedef)
     kelimeler = _liste_yukle(yol)
     kara_liste = kara_liste_yukle(DATA / "wow_kara_liste.txt")
     yer_adlari = yer_adlari_yukle(DATA / "yer_adlari.txt")
@@ -121,12 +169,18 @@ def sozlugu_yukle(cekimli: bool = False) -> Sozluk:
         )
     }
     sozluk = Sozluk(uygun)
-    pickle_kaydet(cekimli, sozluk)
+    pickle_kaydet(hedef == KIP_CEKIMLI, sozluk, kip=hedef)
     return sozluk
 
 
 def sozluk_bilgisi() -> str:
-    yol = DATA / "sozluk_bilgi.txt"
-    if yol.exists():
-        return yol.read_text(encoding="utf-8")
+    parcalar: list[str] = []
+    oyun = DATA / "sozluk_oyun_bilgi.txt"
+    genel = DATA / "sozluk_bilgi.txt"
+    if oyun.exists():
+        parcalar.append(oyun.read_text(encoding="utf-8").strip())
+    if genel.exists():
+        parcalar.append(genel.read_text(encoding="utf-8").strip())
+    if parcalar:
+        return "\n\n".join(parcalar)
     return "Sözlük henüz hazırlanmadı."

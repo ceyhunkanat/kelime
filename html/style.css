@@ -52,7 +52,7 @@ h1 {
 
 .form {
   display: grid;
-  grid-template-columns: 1fr 150px auto;
+  grid-template-columns: 1fr 140px 170px auto;
   gap: 12px;
   align-items: end;
   margin: 24px 0 14px;
@@ -70,7 +70,8 @@ label {
   font-size: 0.88rem;
 }
 
-input {
+input,
+select {
   font: inherit;
   color: var(--beyaz);
   padding: 11px 12px;
@@ -80,7 +81,8 @@ input {
   outline: none;
 }
 
-input:focus {
+input:focus,
+select:focus {
   border-color: var(--sari);
   box-shadow: 0 0 0 3px rgba(224, 185, 58, 0.18);
 }

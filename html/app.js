@@ -20,6 +20,7 @@
   const form = document.getElementById("form");
   const harfGiris = document.getElementById("harfler");
   const minGiris = document.getElementById("minUzunluk");
+  const kipGiris = document.getElementById("sozlukKip");
   const durum = document.getElementById("durum");
   const hata = document.getElementById("hata");
   const tamAlan = document.getElementById("tamKelimeler");
@@ -144,21 +145,45 @@
     }
   }
 
-  const sozlukListe = Array.isArray(window.SOZLUK) ? window.SOZLUK : [];
-  const sozluk = indeksle(sozlukListe);
-  durum.textContent = sozlukListe.length
-    ? "Sözlük hazır: " + sozlukListe.length + " kelime"
-    : "Sözlük yüklenemedi.";
+  const oyunListe = Array.isArray(window.SOZLUK) ? window.SOZLUK : [];
+  const genisListe = Array.isArray(window.SOZLUK_GENIS) ? window.SOZLUK_GENIS : [];
+  const indeksler = {
+    oyun: indeksle(oyunListe),
+    genis: indeksle(genisListe),
+  };
+
+  function aktifListe() {
+    return kipGiris && kipGiris.value === "genis" ? genisListe : oyunListe;
+  }
+
+  function aktifSozluk() {
+    return kipGiris && kipGiris.value === "genis" ? indeksler.genis : indeksler.oyun;
+  }
+
+  function kipAdi() {
+    return kipGiris && kipGiris.value === "genis" ? "geniş sözlük" : "WOW cevapları";
+  }
+
+  function durumuYaz() {
+    const liste = aktifListe();
+    durum.textContent = liste.length
+      ? "Sözlük hazır: " + liste.length + " kelime (" + kipAdi() + ")"
+      : "Sözlük yüklenemedi.";
+  }
+
+  durumuYaz();
+  if (kipGiris) kipGiris.addEventListener("change", durumuYaz);
 
   form.addEventListener("submit", function (olay) {
     olay.preventDefault();
     hata.hidden = true;
     try {
       const { harfler, uzunluk } = girisiDogrula(harfGiris.value, minGiris.value);
-      const sonuc = kelimeleriBul(harfler, sozluk, uzunluk);
+      const liste = aktifListe();
+      const sonuc = kelimeleriBul(harfler, aktifSozluk(), uzunluk);
       const toplam = sonuc.tam.length + Object.values(sonuc.gruplar).reduce((a, b) => a + b.length, 0);
       goster(sonuc);
-      durum.textContent = turkceBuyult(harfler) + "  •  " + toplam + " kelime  •  sözlük " + sozlukListe.length;
+      durum.textContent = turkceBuyult(harfler) + "  •  " + toplam + " kelime  •  " + kipAdi() + " " + liste.length;
     } catch (err) {
       hata.hidden = false;
       hata.textContent = err.message;
