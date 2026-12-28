@@ -48,19 +48,19 @@
 
     form.addEventListener("submit", function (olay) {
       olay.preventDefault();
+      // Mobil klavye kapansın; yanlış şifre uyarısı görünsün.
+      giris.blur();
       if (giris.value === SIFRE) {
         yaz(SIFRE);
         uygula(true);
         if (hata) hata.hidden = true;
         giris.value = "";
-        if (harfler) harfler.focus();
         return;
       }
       if (hata) {
         hata.hidden = false;
         hata.textContent = "Şifre yanlış.";
       }
-      giris.select();
     });
   }
 
