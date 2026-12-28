@@ -78,6 +78,18 @@ h1 {
   color: var(--gri);
 }
 
+.kapi-aciklama,
+.uygulama { display: none; }
+
+:root[data-kapi="acik"] .kapi,
+:root[data-kapi="acik"] .kapi-aciklama,
+:root[data-kapi="acik"] #kapiHata { display: none; }
+
+:root[data-kapi="acik"] .uygulama { display: block; }
+:root[data-kapi="acik"] .uygulama-aciklama { display: block; }
+:root:not([data-kapi="acik"]) .uygulama-aciklama { display: none; }
+:root:not([data-kapi="acik"]) .kapi-aciklama { display: block; }
+
 .form {
   display: grid;
   grid-template-columns: 1fr 140px 170px auto;
@@ -88,6 +100,11 @@ h1 {
   background: var(--panel);
   border: 1px solid var(--cizgi);
   border-radius: 14px;
+}
+
+.form.kapi {
+  grid-template-columns: 1fr auto;
+  max-width: 420px;
 }
 
 label {
@@ -203,6 +220,11 @@ button:active { background: var(--sari-koyu); }
   box-shadow: 0 1px 3px rgba(40, 34, 16, 0.06);
 }
 
+#kapiHata {
+  margin: 0 0 14px;
+  max-width: 420px;
+}
+
 :root[data-tema="acik"] .kutu h2::before {
   content: "";
   display: inline-block;
@@ -233,7 +255,8 @@ button:active { background: var(--sari-koyu); }
 .gruplar h3:first-child { margin-top: 0; }
 
 @media (max-width: 700px) {
-  .form { grid-template-columns: 1fr; }
+  .form,
+  .form.kapi { grid-template-columns: 1fr; }
   .sayfa { padding-top: 16px; }
   .ust { flex-direction: column-reverse; align-items: stretch; gap: 8px; }
   .tema-dugme { align-self: flex-end; padding: 8px; }

@@ -190,5 +190,5 @@
     }
   });
 
-  harfGiris.focus();
+  if (document.documentElement.getAttribute("data-kapi") === "acik") harfGiris.focus();
 })();
