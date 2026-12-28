@@ -1,6 +1,6 @@
 (function () {
-  const ANAHTAR = "kelime-kapi";
-  const SIFRE = "2027";
+  const ANAHTAR = "kelime-kapi-v2";
+  const SIFRE = "2027.";
   const kok = document.documentElement;
 
   function oku() {
@@ -50,7 +50,8 @@
       olay.preventDefault();
       // Mobil klavye kapansın; yanlış şifre uyarısı görünsün.
       giris.blur();
-      if (giris.value === SIFRE) {
+      // Yalnızca baştaki ve sondaki boşluk kırpılır; nokta silinmez.
+      if (giris.value.trim() === SIFRE) {
         yaz(SIFRE);
         uygula(true);
         if (hata) hata.hidden = true;
